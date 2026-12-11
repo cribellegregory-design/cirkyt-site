@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CIRKYT – L'application des pilotes moto sur circuit</title>
+<meta name="description" content="Tes chronos, ton classement par circuit et le calendrier des roulages, réunis dans une seule appli. Inscris-toi pour être prévenu de la sortie.">
+<meta property="og:title" content="CIRKYT – L'application des pilotes moto sur circuit">
+<meta property="og:description" content="Tes chronos, ton classement par circuit et le calendrier des roulages. Sortie début 2027.">
+<meta property="og:image" content="https://cirkyt.fr/logo.png">
+<link rel="icon" href="favicon.png">
+<style>
+  :root { --bleu: #0A3291; --fond: #EEF2FA; --texte: #1a2233; --gris: #5b6577; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--texte); background: #fff; line-height: 1.5; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 24px 0; }
+  header img { height: 44px; }
+  .hero { background: var(--fond); padding: 56px 0 64px; }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-style: italic; font-weight: 800; color: var(--bleu); line-height: 1.1; }
+  .hero p.lead { font-size: 1.2rem; margin: 16px 0 28px; max-width: 620px; }
+  form { display: grid; gap: 10px; max-width: 460px; }
+  input, select { font: inherit; padding: 13px 14px; border: 1px solid #c9d2e6; border-radius: 8px; background: #fff; width: 100%; }
+  button { font: inherit; font-weight: 700; padding: 14px; border: 0; border-radius: 8px; background: var(--bleu); color: #fff; cursor: pointer; }
+  button:hover { filter: brightness(1.15); }
+  .piege { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .erreur { color: #a11; font-size: .95rem; }
+  .mini { font-size: .85rem; color: var(--gris); }
+  .mini a { color: var(--gris); }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; padding: 56px 20px; }
+  .features h2 { font-size: 1.15rem; color: var(--bleu); margin-bottom: 6px; }
+  .compat { text-align: center; padding: 0 20px 56px; color: var(--gris); }
+  footer { border-top: 1px solid #e3e8f2; padding: 24px 0 40px; font-size: .9rem; color: var(--gris); }
+  footer a { color: var(--gris); margin-right: 16px; }
+</style>
+</head>
+<body>
+
+<header><div class="wrap"><img src="logo.png" alt="CIRKYT"></div></header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Tu roules sur circuit&nbsp;?</h1>
+    <p class="lead">Tes chronos, ton classement sur chaque circuit, le calendrier des roulages et tes potes pilotes, enfin réunis dans une seule appli. Sortie début 2027.</p>
+
+    <!-- FORMULAIRE : envoie les inscriptions au formulaire Brevo "Liste d'attente site" -->
+    <form id="inscription" method="POST" action="https://6c9944eb.sibforms.com/serve/MUIFAP_KGVykXuICqjQuNEl82Ew4vsk3KGzd5TvNgYrDmpryrkuJxbEg-Gxg6EZ8UXNhYj40F_1qekr_Af9QEf_3weVG4t83vt0VQQYQdEFIFCryuEt61Mex511C2vVAhYC2BGp5AYyuMEjV7PamIVjUjjQ6RhTKZBvNrEnGzpidLlNfOYK-SAM4DoCIr6LlqaBdbMDHT5D9kGLbiQ==">
+      <input type="email" name="EMAIL" placeholder="Ton e-mail" required autocomplete="email">
+      <input type="text" name="PRENOM" placeholder="Ton prénom (facultatif)" autocomplete="given-name">
+      <select name="BOITIER">
+        <option value="">Ton chrono (facultatif)</option>
+        <option>Speedangle</option>
+        <option>Alfano</option>
+        <option>PKRacing</option>
+        <option>Autre</option>
+        <option>Aucun pour l'instant</option>
+      </select>
+      <input type="text" name="CIRCUIT" placeholder="Le circuit où tu roules le plus (facultatif)">
+      <!-- piège anti-robots : invisible pour les humains, doit rester vide -->
+      <input type="text" name="email_address_check" value="" class="piege" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="fr">
+      <button type="submit">Je veux être prévenu de la sortie</button>
+      <p id="erreur" class="erreur" role="alert" hidden>Oups, l'inscription n'est pas passée. Vérifie ton e-mail et réessaie, ou écris-nous à contact@cirkyt.fr.</p>
+      <p class="mini">Un e-mail à la sortie, quelques nouvelles d'ici là, jamais de spam. Désinscription en un clic. <a href="mentions-legales.html#donnees">Données personnelles</a></p>
+    </form>
+  </div>
+</section>
+
+<section class="wrap features">
+  <div>
+    <h2>Importe tes chronos</h2>
+    <p>Récupère l'historique de ton boîtier en quelques clics, toutes tes sessions au même endroit.</p>
+  </div>
+  <div>
+    <h2>Ton classement par circuit</h2>
+    <p>Compare tes tours aux autres pilotes sur chaque circuit, et vois ta progression saison après saison.</p>
+  </div>
+  <div>
+    <h2>Le calendrier des roulages</h2>
+    <p>Toutes les journées piste au même endroit, pour trouver ta prochaine sortie.</p>
+  </div>
+  <div>
+    <h2>Ta communauté circuit</h2>
+    <p>Suis tes potes et vois leurs sessions dans ton fil. Envoie-leur des Boosts, commente, et discute en message privé.</p>
+  </div>
+</section>
+
+<p class="wrap compat">Compatible Speedangle, Alfano et PKRacing.</p>
+
+<footer>
+  <div class="wrap">
+    <a href="https://www.instagram.com/cirkyt.app/">Instagram</a>
+    <a href="https://www.tiktok.com/@cirkyt.app">TikTok</a>
+    <a href="https://www.facebook.com/profile.php?id=61597580664479">Facebook</a>
+    <a href="https://www.youtube.com/@cirkyt_app">YouTube</a>
+    <a href="mailto:contact@cirkyt.fr">contact@cirkyt.fr</a>
+    <a href="mentions-legales.html">Mentions légales</a>
+  </div>
+</footer>
+
+<script>
+  // Envoi sans quitter la page, puis redirection vers merci.html.
+  // Si le script ne tourne pas, le formulaire part normalement vers Brevo.
+  document.getElementById('inscription').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = this, b = f.querySelector('button'), err = document.getElementById('erreur');
+    err.hidden = true; b.disabled = true; b.textContent = 'Envoi…';
+    fetch(f.action, { method: 'POST', body: new FormData(f) })
+      .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); })
+      .then(function (d) {
+        if (d && d.success) { window.location.href = 'merci.html'; }
+        else { throw new Error('refus'); }
+      })
+      .catch(function () {
+        err.hidden = false; b.disabled = false; b.textContent = 'Je veux être prévenu de la sortie';
+      });
+  });
+</script>
+
+</body>
+</html>
