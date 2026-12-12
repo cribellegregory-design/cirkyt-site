@@ -80,6 +80,12 @@
   .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 22px 26px; padding: 32px 20px 28px; }
   .features h2 { font-size: 1.15rem; color: var(--bleu); margin-bottom: 6px; }
   .compat { text-align: center; padding: 0 20px 44px; color: var(--gris); font-size: .95rem; }
+  html { scroll-behavior: smooth; }
+  #inscription { scroll-margin-top: 24px; }
+  .cta-bas { text-align: center; padding: 6px 20px 40px; }
+  .cta-bas p { font-weight: 700; font-size: 1.1rem; margin-bottom: 14px; }
+  .btn-cta { display: inline-block; font-weight: 700; padding: 14px 26px; border-radius: 8px; background: var(--bleu); color: #fff; text-decoration: none; }
+  .btn-cta:hover { filter: brightness(1.15); }
   .reseaux-bloc { background: var(--fond); padding: 34px 0 38px; text-align: center; }
   .reseaux-titre { font-size: 1.2rem; font-weight: 800; font-style: italic; color: var(--bleu); margin-bottom: 18px; }
   .reseaux-liens { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
@@ -92,6 +98,7 @@
   footer a { color: var(--gris); margin-right: 16px; }
   @media (max-width: 760px) { .features { padding-top: 26px; } .mini { font-size: .75rem; } }
 </style>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="5b6fd7db-b6cc-44d5-920d-7ca8845f9110" data-domains="cirkyt.fr"></script>
 </head>
 <body>
 
@@ -158,6 +165,11 @@
 </section>
 
 
+<section class="cta-bas">
+  <p>Convaincu&nbsp;? Sois parmi les premiers à rouler avec CIRKYT.</p>
+  <a class="btn-cta" href="#inscription">Je veux être prévenu de la sortie</a>
+</section>
+
 <section class="reseaux-bloc">
   <div class="wrap">
     <p class="reseaux-titre">Rejoins déjà la communauté CIRKYT sur les réseaux sociaux&nbsp;!</p>
@@ -200,6 +212,12 @@
     function ajuste() { ch.placeholder = ch.clientWidth < 420 ? court : long; }
     ajuste(); window.addEventListener('resize', ajuste); window.addEventListener('load', ajuste);
   })();
+  // Bouton du bas : remonte au formulaire et place le curseur dans le champ e-mail
+  document.querySelectorAll('a[href="#inscription"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      setTimeout(function () { var e = document.querySelector('#inscription input[name=EMAIL]'); if (e) e.focus({ preventScroll: true }); }, 600);
+    });
+  });
   // Points du carrousel mobile : suit l'écran visible
   (function () {
     var box = document.querySelector('.phones'), pts = document.querySelectorAll('.glisse i');
