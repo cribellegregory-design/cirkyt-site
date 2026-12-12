@@ -7,30 +7,70 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="favicon.png">
 <style>
-  :root { --bleu: #0A3291; --fond: #EEF2FA; --texte: #1a2233; --gris: #5b6577; }
+  :root { --bleu: #0A3291; --fond: #EEF2FA; --texte: #1a2233; --gris: #5b6577; --vert: #1a9a5b; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--texte); background: var(--fond); line-height: 1.5; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
-  .carte { background: #fff; max-width: 520px; width: 100%; padding: 40px 32px; border-radius: 14px; text-align: center; box-shadow: 0 6px 24px rgba(10,50,145,.08); }
-  img { height: 44px; margin-bottom: 24px; }
-  h1 { font-size: 1.8rem; font-style: italic; font-weight: 800; color: var(--bleu); margin-bottom: 12px; }
+  .carte { background: #fff; max-width: 540px; width: 100%; padding: 40px 32px 32px; border-radius: 16px; text-align: center; box-shadow: 0 10px 30px rgba(10,50,145,.10); }
+  .logo { height: 42px; margin-bottom: 28px; }
+  .etapes { display: flex; align-items: flex-start; justify-content: center; margin: 0 auto 28px; max-width: 400px; }
+  .etape { flex: 1; font-size: .78rem; color: var(--gris); position: relative; }
+  .etape span { display: flex; align-items: center; justify-content: center; width: 30px; height: 30px; margin: 0 auto 6px; border-radius: 50%; background: #e3e8f2; color: var(--gris); font-weight: 700; position: relative; z-index: 1; }
+  .etape:not(:last-child)::after { content: ""; position: absolute; top: 15px; left: calc(50% + 18px); right: calc(-50% + 18px); height: 2px; background: #e3e8f2; }
+  .etape.fait span { background: var(--vert); color: #fff; }
+  .etape.fait::after { background: var(--vert) !important; }
+  .etape.actif span { background: var(--bleu); color: #fff; box-shadow: 0 0 0 5px rgba(10,50,145,.15); }
+  .etape.actif { color: var(--bleu); font-weight: 700; }
+  h1 { font-size: 1.9rem; font-style: italic; font-weight: 800; color: var(--bleu); margin-bottom: 10px; }
   p { margin-bottom: 14px; }
-  .reseaux a { display: inline-block; margin: 6px 8px; color: var(--bleu); font-weight: 600; }
-  .retour { display: inline-block; margin-top: 18px; color: var(--gris); font-size: .9rem; }
+  .mail { display: flex; gap: 14px; align-items: center; text-align: left; background: var(--fond); border-radius: 12px; padding: 14px 16px; margin: 20px 0 16px; }
+  .mail svg { flex: none; }
+  .mail small { display: block; color: var(--gris); font-size: .8rem; }
+  .mail strong { font-size: .95rem; }
+  .boutons { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 14px; }
+  .btn { display: inline-block; padding: 11px 18px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: .95rem; }
+  .btn.plein { background: var(--bleu); color: #fff; }
+  .btn.vide { border: 1.5px solid var(--bleu); color: var(--bleu); }
+  .astuce { font-size: .88rem; color: var(--gris); }
+  hr { border: 0; border-top: 1px solid #e3e8f2; margin: 22px 0 18px; }
+  .reseaux { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 10px; }
+  .reseaux a { padding: 7px 14px; border-radius: 999px; background: var(--fond); color: var(--bleu); font-weight: 600; font-size: .9rem; text-decoration: none; }
+  .reseaux a:hover, .btn:hover { filter: brightness(1.1); }
+  .retour { display: inline-block; margin-top: 22px; color: var(--gris); font-size: .88rem; }
 </style>
 </head>
 <body>
 <div class="carte">
-  <img src="logo.png" alt="CIRKYT">
-  <h1>Plus qu’une étape !</h1>
-  <p>On vient de t'envoyer un e-mail. <strong>Clique sur le lien qu'il contient</strong> pour confirmer ton inscription.</p>
-  <p>Rien reçu d'ici quelques minutes ? Jette un œil dans tes spams ou l'onglet Promotions.</p>
-  <p>En attendant, suis les coulisses de CIRKYT :</p>
-  <p class="reseaux">
+  <img class="logo" src="logo.png" alt="CIRKYT">
+
+  <div class="etapes" aria-label="Étape 2 sur 3">
+    <div class="etape fait"><span>✓</span>Inscrit</div>
+    <div class="etape actif"><span>2</span>Confirme par e-mail</div>
+    <div class="etape"><span>3</span>C'est bon&nbsp;!</div>
+  </div>
+
+  <h1>Plus qu’une étape&nbsp;!</h1>
+  <p>On vient de t'envoyer un e-mail. <strong>Clique sur le bouton qu'il contient</strong> pour confirmer ton inscription. Sans ça, on ne pourra pas te prévenir de la sortie.</p>
+
+  <div class="mail">
+    <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#0A3291" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    <div>
+      <small>Cherche ce message :</small>
+      <strong>CIRKYT</strong> · Confirme ton inscription à CIRKYT
+    </div>
+  </div>
+
+  <div class="boutons">
+    <a class="btn plein" href="https://mail.google.com/mail/u/0/#search/from%3Acontact%40cirkyt.fr" target="_blank" rel="noopener">Ouvrir Gmail</a>
+    <a class="btn vide" href="https://outlook.live.com/mail/" target="_blank" rel="noopener">Ouvrir Outlook</a>
+  </div>
+  <p class="astuce">Rien reçu d'ici quelques minutes&nbsp;? Regarde dans tes spams ou l'onglet Promotions.</p>
+
+  <hr>
+  <p class="astuce">En attendant, suis les coulisses de CIRKYT&nbsp;:</p>
+  <div class="reseaux">
     <a href="https://www.instagram.com/cirkyt.app/">Instagram</a>
-    <a href="https://www.tiktok.com/@cirkyt.app">TikTok</a>
     <a href="https://www.facebook.com/profile.php?id=61597580664479">Facebook</a>
-    <a href="https://www.youtube.com/@cirkyt_app">YouTube</a>
-  </p>
+  </div>
   <a class="retour" href="index.html">← Retour à l'accueil</a>
 </div>
 </body>
