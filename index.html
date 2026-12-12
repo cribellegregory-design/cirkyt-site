@@ -24,6 +24,8 @@
   button { font: inherit; font-weight: 700; padding: 14px; border: 0; border-radius: 8px; background: var(--bleu); color: #fff; cursor: pointer; }
   button:hover { filter: brightness(1.15); }
   .piege { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .envoi { display: grid; }
+  #captcha.visible { margin-bottom: 10px; }
   .erreur { color: #a11; font-size: .95rem; }
   .mini { font-size: .8rem; color: var(--gris); }
   .mini a { color: var(--gris); }
@@ -99,6 +101,19 @@
   @media (max-width: 760px) { .features { padding-top: 26px; } .mini { font-size: .75rem; } }
 </style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="5b6fd7db-b6cc-44d5-920d-7ca8845f9110" data-domains="cirkyt.fr"></script>
+<script>
+  // Captcha Cloudflare Turnstile : fonctions appelées par le widget
+  window.cirkytCaptcha = { jeton: '', interactif: false, attente: null };
+  function captchaOk(t) { cirkytCaptcha.jeton = t; if (cirkytCaptcha.attente) { var f = cirkytCaptcha.attente; cirkytCaptcha.attente = null; f(); } }
+  function captchaExpire() { cirkytCaptcha.jeton = ''; }
+  function captchaErreur() { cirkytCaptcha.jeton = ''; }
+  function captchaInteractif() {
+    cirkytCaptcha.interactif = true;
+    var c = document.getElementById('captcha'); if (c) c.classList.add('visible');
+    var b = document.querySelector('#inscription button'); if (b && cirkytCaptcha.attente) b.textContent = 'Coche la case ci-dessus';
+  }
+</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
 
@@ -123,7 +138,11 @@
       <!-- piège anti-robots : invisible pour les humains, doit rester vide -->
       <input type="text" name="email_address_check" value="" class="piege" tabindex="-1" autocomplete="off" aria-hidden="true">
       <input type="hidden" name="locale" value="fr">
-      <button type="submit">Je veux être prévenu de la sortie</button>
+      <div class="envoi">
+        <!-- anti-robots Cloudflare Turnstile (relié au formulaire Brevo) : invisible sauf si une vérification est nécessaire -->
+        <div id="captcha" class="cf-turnstile" data-sitekey="0x4AAAAAAGs0DM0LvJqxkmMz" data-language="fr" data-theme="light" data-size="flexible" data-appearance="interaction-only" data-callback="captchaOk" data-expired-callback="captchaExpire" data-error-callback="captchaErreur" data-before-interactive-callback="captchaInteractif"></div>
+        <button type="submit">Je veux être prévenu de la sortie</button>
+      </div>
       <p id="erreur" class="erreur" role="alert" hidden>Oups, l'inscription n'est pas passée. Vérifie ton e-mail et réessaie, ou écris-nous à contact@cirkyt.fr.</p>
       <p class="mini">Zéro spam, désinscription en 1 clic · <a href="mentions-legales.html#donnees">Données personnelles</a></p>
     </form>
@@ -188,22 +207,46 @@
 </footer>
 
 <script>
-  // Envoi sans quitter la page, puis redirection vers merci.html.
-  // Si le script ne tourne pas, le formulaire part normalement vers Brevo.
-  document.getElementById('inscription').addEventListener('submit', function (e) {
-    e.preventDefault();
-    var f = this, b = f.querySelector('button'), err = document.getElementById('erreur');
-    err.hidden = true; b.disabled = true; b.textContent = 'Envoi…';
-    fetch(f.action, { method: 'POST', body: new FormData(f) })
-      .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); })
-      .then(function (d) {
-        if (d && d.success) { window.location.href = 'merci.html'; }
-        else { throw new Error('refus'); }
-      })
-      .catch(function () {
-        err.hidden = false; b.disabled = false; b.textContent = 'Je veux être prévenu de la sortie';
-      });
-  });
+  (function () {
+    var f = document.getElementById('inscription'), b = f.querySelector('button'), err = document.getElementById('erreur');
+    var LIBELLE = 'Je veux être prévenu de la sortie';
+    var MSG = err.textContent;
+    var MSG_CAPTCHA = "La vérification anti-robots n'a pas abouti. Recharge la page et réessaie, ou écris-nous à contact@cirkyt.fr.";
+    var minuterie = null;
+    function echec(msg) {
+      clearTimeout(minuterie); cirkytCaptcha.attente = null;
+      err.textContent = msg || MSG; err.hidden = false; b.disabled = false; b.textContent = LIBELLE;
+    }
+    function nouveauJeton() { cirkytCaptcha.jeton = ''; try { if (window.turnstile) turnstile.reset(); } catch (x) {} }
+    function envoyer() {
+      clearTimeout(minuterie);
+      b.textContent = 'Envoi…';
+      var d = new FormData(f);
+      // même jeton sous les deux noms possibles, pour que Brevo le trouve
+      d.set('cf-turnstile-response', cirkytCaptcha.jeton);
+      d.set('g-recaptcha-response', cirkytCaptcha.jeton);
+      fetch(f.action, { method: 'POST', body: d })
+        .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); })
+        .then(function (rep) {
+          if (rep && rep.success) { window.location.href = 'merci.html'; }
+          else { throw new Error('refus'); }
+        })
+        .catch(function () { nouveauJeton(); echec(); });
+    }
+    // Envoi sans quitter la page, puis redirection vers merci.html.
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      err.hidden = true; b.disabled = true;
+      if (!cirkytCaptcha.jeton && window.turnstile) { try { cirkytCaptcha.jeton = turnstile.getResponse() || ''; } catch (x) {} }
+      if (cirkytCaptcha.jeton) { envoyer(); return; }
+      // Jeton pas encore prêt : on attend la fin de la vérification
+      b.textContent = cirkytCaptcha.interactif ? 'Coche la case ci-dessus' : 'Vérification anti-robots…';
+      cirkytCaptcha.attente = envoyer;
+      if (!cirkytCaptcha.interactif) {
+        minuterie = setTimeout(function () { if (cirkytCaptcha.attente && !cirkytCaptcha.interactif) echec(MSG_CAPTCHA); }, 20000);
+      }
+    });
+  })();
   // Sur petit écran, libellé raccourci pour qu'il tienne dans le champ
   (function () {
     var ch = document.querySelector('input[name=BOITIER]');
