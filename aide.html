@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aide et contact – CIRKYT</title>
+<meta name="description" content="Les réponses aux questions fréquentes sur CIRKYT et comment nous écrire.">
+<link rel="icon" href="favicon.png">
+<style>
+  :root { --bleu: #0A3291; --fond: #EEF2FA; --texte: #1a2233; --gris: #5b6577; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--texte); background: #fff; line-height: 1.6; overflow-wrap: break-word; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 18px 0; }
+  header img { height: 44px; display: block; }
+  .hero { background: var(--fond); padding: 36px 0 32px; position: relative; overflow: hidden; }
+  .hero .wrap { position: relative; z-index: 1; }
+  .hero h1 { font-size: clamp(1.8rem, 5vw, 2.7rem); font-style: italic; font-weight: 800; color: var(--bleu); line-height: 1.15; }
+  .hero p { margin-top: 12px; }
+  .swoosh { position: absolute; top: -110px; right: -220px; width: 900px; max-width: none; pointer-events: none; }
+  main { padding: 28px 0 48px; }
+  main h2 { color: var(--bleu); font-size: 1.25rem; line-height: 1.3; margin: 34px 0 10px; scroll-margin-top: 16px; }
+  main > .wrap > h2:first-child { margin-top: 0; }
+  main p { margin: 0 0 12px; }
+  main ul, main ol { margin: 0 0 14px; padding-left: 22px; }
+  main li { margin-bottom: 6px; }
+  main a { color: var(--bleu); }
+  mark { background: #FFE58A; color: #4a3500; padding: 1px 6px; border-radius: 4px; white-space: nowrap; }
+  .essentiel { border: 2px solid var(--bleu); border-radius: 14px; padding: 18px 20px 8px; margin: 20px 0; }
+  .essentiel h2 { margin: 0 0 8px; font-style: italic; }
+  details { border: 1px solid #c9d2e6; border-radius: 10px; margin: 0 0 10px; }
+  summary { cursor: pointer; padding: 13px 16px; font-weight: 700; }
+  details p { padding: 0 16px 4px; }
+  .sommaire ol { padding: 0 16px 8px 40px; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 18px; font-size: .96rem; }
+  th { text-align: left; background: var(--bleu); color: #fff; padding: 9px 12px; }
+  td { padding: 9px 12px; border-bottom: 1px solid #d6ddee; vertical-align: top; }
+  tbody tr:nth-child(even) td { background: #F7F9FE; }
+  .btn-cta, main a.btn-cta { display: inline-block; font-weight: 700; padding: 13px 22px; border-radius: 8px; background: var(--bleu); color: #fff; text-decoration: none; }
+  .btn-cta:hover { filter: brightness(1.15); }
+  footer { background: var(--fond); padding: 22px 0 28px; font-size: .9rem; color: var(--gris); text-align: center; }
+  footer a { color: var(--gris); display: inline-block; padding: 6px 9px; }
+  footer a[aria-current] { font-weight: 700; color: var(--bleu); text-decoration: none; }
+  @media (max-width: 640px) {
+    .hero { padding: 24px 0; }
+    table, tbody, tr, td { display: block; }
+    thead { position: absolute; left: -9999px; }
+    tr { border: 1px solid #d6ddee; border-radius: 10px; margin-bottom: 10px; padding: 10px 14px; }
+    td, tbody tr:nth-child(even) td { border: 0; padding: 0; background: none; }
+    td + td { margin-top: 5px; }
+    td:first-child { font-weight: 600; }
+    td + td::before { content: attr(data-t) " : "; color: var(--gris); font-size: .88rem; }
+  }
+</style>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="5b6fd7db-b6cc-44d5-920d-7ca8845f9110" data-domains="cirkyt.fr"></script>
+</head>
+<body>
+<header><div class="wrap"><a href="index.html"><img src="logo.png" alt="CIRKYT, retour à l’accueil"></a></div></header>
+<section class="hero">
+  <svg class="swoosh" viewBox="0 0 1000 420" aria-hidden="true"><defs><linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#0A3291" stop-opacity="0"/><stop offset=".6" stop-color="#3D63C9" stop-opacity=".30"/><stop offset="1" stop-color="#0A3291" stop-opacity=".12"/></linearGradient></defs>
+    <path d="M60 330 C 300 120, 700 40, 930 110 C 990 130, 960 190, 860 230 C 900 170, 820 120, 640 130 C 420 145, 230 230, 60 330 Z" fill="url(#sw)"/></svg>
+  <div class="wrap"><h1>Aide et contact</h1><p>Une question, un problème ou une idée&nbsp;?</p><p><a class="btn-cta" href="mailto:contact@cirkyt.fr">contact@cirkyt.fr</a></p></div>
+</section>
+<main><div class="wrap">
+<h2>Importer mes chronos</h2>
+<details class="faq"><summary>Comment importer un fichier ?</summary><p>Copie d’abord les fichiers de ton boîtier sur ton téléphone. Dans l’appli, ouvre Activités, appuie sur le bouton +, puis « Importer mes chronos » et choisis-les. CIRKYT retrouve la date, le circuit et tes tours. Tu vérifies avant d’enregistrer.</p></details>
+<details class="faq"><summary>Mon boîtier n’est pas reconnu.</summary><p>Ton fichier reste dans ton compte, en privé. Indique la marque et le modèle, puis appuie sur « Autoriser et envoyer à CIRKYT » : cela nous aide à l’ajouter.</p></details>
+<details class="faq"><summary>Je n’ai pas de boîtier.</summary><p>Crée ta journée à la main, avec ou sans temps au tour.</p></details>
+<h2>Comprendre le classement</h2>
+<details class="faq"><summary>Pourquoi mon temps n’est pas classé ?</summary><p>Seules les activités réglées sur « Tout le monde » entrent dans le classement général. Les tours incomplets et les temps impossibles ne comptent pas.</p></details>
+<details class="faq"><summary>Quel temps est retenu ?</summary><p>Ton meilleur tour sur le circuit, qu’il soit importé, lu sur une photo ou saisi à la main. Pour un fichier de boîtier, c’est le temps du boîtier.</p></details>
+<details class="faq"><summary>Mon profil est privé, suis-je classé ?</summary><p>Oui, si ton activité est réglée sur « Tout le monde ». Règle-la sur « Mes abonnés » ou « Moi uniquement » pour ne pas y figurer.</p></details>
+<h2>Mon compte</h2>
+<details class="faq"><summary>J’ai oublié mon mot de passe.</summary><p>Sur la page de connexion, appuie sur « Mot de passe oublié ». Tu reçois un e‑mail : regarde aussi dans tes courriers indésirables.</p></details>
+<details class="faq"><summary>J’ai supprimé une activité par erreur.</summary><p>Ouvre la corbeille des Activités et restaure-la.</p></details>
+<details class="faq"><summary>Je veux une copie de mes données.</summary><p>Écris à <a href="mailto:contact@cirkyt.fr?subject=Copie%20de%20mes%20donn%C3%A9es">contact@cirkyt.fr</a> depuis l’adresse e‑mail de ton compte, avec l’objet « Copie de mes données ». Tu la reçois sous un mois.</p></details>
+<details class="faq"><summary>Je veux supprimer mon compte.</summary><p>Suis la page <a href="supprimer-mon-compte.html">Supprimer mon compte</a>.</p></details>
+<h2>Nous écrire</h2>
+<ul>
+<li><strong>Un problème dans l’appli</strong> : indique ton téléphone, ce que tu faisais et ce qui s’est affiché. Une capture d’écran aide beaucoup.</li>
+<li><strong>Un contenu ou un pilote à signaler</strong> : utilise « Signaler » dans l’appli, ou envoie-nous le lien ou le pseudo.</li>
+<li><strong>Tes données personnelles</strong> : consulte la <a href="confidentialite.html">politique de confidentialité</a> ou écris-nous.</li>
+</ul>
+<p>CIRKYT est éditée par Grégory Cribelle : voir les <a href="mentions-legales.html">mentions légales</a>.</p>
+
+</div></main>
+<footer><div class="wrap">
+  <a href="aide.html" aria-current="page">Aide et contact</a>
+  <a href="confidentialite.html">Confidentialité</a>
+  <a href="conditions.html">Conditions d’utilisation</a>
+  <a href="supprimer-mon-compte.html">Supprimer mon compte</a>
+  <a href="mentions-legales.html">Mentions légales</a>
+</div></footer>
+</body>
+</html>
