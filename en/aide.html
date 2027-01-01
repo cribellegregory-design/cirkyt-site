@@ -8,6 +8,9 @@
 <link rel="icon" href="../favicon.png">
 <link rel="alternate" hreflang="fr" href="https://cirkyt.fr/aide">
 <link rel="alternate" hreflang="en" href="https://cirkyt.fr/en/aide">
+<link rel="alternate" hreflang="es" href="https://cirkyt.fr/es/aide">
+<link rel="alternate" hreflang="de" href="https://cirkyt.fr/de/aide">
+<link rel="alternate" hreflang="it" href="https://cirkyt.fr/it/aide">
 <style>
   :root { --bleu: #0A3291; --fond: #EEF2FA; --texte: #1a2233; --gris: #5b6577; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -52,7 +55,7 @@
     td, tbody tr:nth-child(even) td { border: 0; padding: 0; background: none; }
     td + td { margin-top: 5px; }
     td:first-child { font-weight: 600; }
-    td + td::before { content: attr(data-t) " : "; color: var(--gris); font-size: .88rem; }
+    td + td::before { content: attr(data-t) " : "; color: var(--gris); font-size: .88rem; }html:not([lang=fr]) td + td::before{content:attr(data-t) ": "}
   }
   footer .langues { margin-top: 10px; }
 </style>
@@ -68,13 +71,14 @@
 <main><div class="wrap">
 <h2>Importing my lap times</h2>
 <details class="faq"><summary>How do I import a file?</summary><p>First copy the files from your lap timer to your phone. In the app, open Activities, tap the + button, then “Import my lap times” and choose them. CIRKYT finds the date, the circuit and your laps. You check before saving.</p></details>
-<details class="faq"><summary>My lap timer is not recognised.</summary><p>Your file stays in your account, in private. Enter the make and model, then tap “Send my file to CIRKYT”. We open it only to learn to read your lap timer, and we reply to you by email. If sending fails, write to <a href="mailto:contact@cirkyt.fr">contact@cirkyt.fr</a> and attach your file.</p></details>
+<details class="faq"><summary>My lap timer is not recognised.</summary><p>Your file stays in your account, in private. Enter the make and model, then tap “Send my file to CIRKYT”. We open it only to learn to read your lap timer, and we reply to you in the app and by email. If sending fails, write to <a href="mailto:contact@cirkyt.fr">contact@cirkyt.fr</a> and attach your file.</p></details>
 <details class="faq"><summary>I do not have a lap timer.</summary><p>Create your day by hand, with or without lap times.</p></details>
 <h2>Understanding the leaderboard</h2>
 <details class="faq"><summary>Why is my time not ranked?</summary><p>Only activities set to “Everyone” go into the general leaderboard. Incomplete laps and impossible times do not count.</p></details>
 <details class="faq"><summary>Which time is used?</summary><p>Your best lap at the circuit, whether imported, read from a photo or typed in by hand. For a lap timer file, it is the lap timer’s time. If your file contains no lap times, CIRKYT works them out from your GPS trace.</p></details>
 <details class="faq"><summary>What does the symbol next to a time mean?</summary><p>A stopwatch: the time comes from a lap timer file. A camera: it was read from a photo. A pencil: it was typed in or changed by hand.</p></details>
 <details class="faq"><summary>I have been asked to check a time, what should I do?</summary><p>Open Profile, then My account, then “Decisions and appeals”. Correct it, exclude it or reply within 7 days. Otherwise it leaves the leaderboard, but it stays in your logbook.</p></details>
+<details class="faq"><summary>One of my times doesn’t look right, what should I do?</summary><p>In your activity, tap the lap, then “This time doesn’t look right to me”. The app explains small differences with your lap timer. If that is not enough, send your request: we check your file and answer you. This is only possible for a time from a lap timer file.</p></details>
 <details class="faq"><summary>My profile is private, am I ranked?</summary><p>Yes, if your activity is set to “Everyone”. Set it to “My followers” or “Only me” to stay out.</p></details>
 <h2>My account</h2>
 <details class="faq"><summary>I have forgotten my password.</summary><p>On the sign-in page, tap “Forgotten password”. You receive an email: check your junk mail too.</p></details>
@@ -100,6 +104,9 @@
 </div><div class="wrap langues">
   <a href="../aide.html" lang="fr" hreflang="fr">Français</a>
   <a href="../en/aide.html" lang="en" hreflang="en" aria-current="true">English</a>
+  <a href="../es/aide.html" lang="es" hreflang="es">Español</a>
+  <a href="../de/aide.html" lang="de" hreflang="de">Deutsch</a>
+  <a href="../it/aide.html" lang="it" hreflang="it">Italiano</a>
 </div></footer>
 </body>
 </html>

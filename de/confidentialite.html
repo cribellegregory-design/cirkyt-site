@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – CIRKYT</title>
+<meta name="description" content="Welche Daten die App CIRKYT nutzt, warum, wer sie sieht und wie du sie löschst.">
+<link rel="icon" href="../favicon.png">
+<link rel="alternate" hreflang="fr" href="https://cirkyt.fr/confidentialite">
+<link rel="alternate" hreflang="en" href="https://cirkyt.fr/en/confidentialite">
+<link rel="alternate" hreflang="es" href="https://cirkyt.fr/es/confidentialite">
+<link rel="alternate" hreflang="de" href="https://cirkyt.fr/de/confidentialite">
+<link rel="alternate" hreflang="it" href="https://cirkyt.fr/it/confidentialite">
+<style>
+  :root { --bleu: #0A3291; --fond: #EEF2FA; --texte: #1a2233; --gris: #5b6577; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--texte); background: #fff; line-height: 1.6; overflow-wrap: break-word; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 18px 0; }
+  header img { height: 44px; display: block; }
+  .hero { background: var(--fond); padding: 36px 0 32px; position: relative; overflow: hidden; }
+  .hero .wrap { position: relative; z-index: 1; }
+  .hero h1 { font-size: clamp(1.8rem, 5vw, 2.7rem); font-style: italic; font-weight: 800; color: var(--bleu); line-height: 1.15; }
+  .hero p { margin-top: 12px; }
+  .swoosh { position: absolute; top: -110px; right: -220px; width: 900px; max-width: none; pointer-events: none; }
+  main { padding: 28px 0 48px; }
+  main h2 { color: var(--bleu); font-size: 1.25rem; line-height: 1.3; margin: 34px 0 10px; scroll-margin-top: 16px; }
+  main > .wrap > h2:first-child { margin-top: 0; }
+  main p { margin: 0 0 12px; }
+  main ul, main ol { margin: 0 0 14px; padding-left: 22px; }
+  main li { margin-bottom: 6px; }
+  main a { color: var(--bleu); }
+  mark { background: #FFE58A; color: #4a3500; padding: 1px 6px; border-radius: 4px; white-space: nowrap; }
+  .essentiel { border: 2px solid var(--bleu); border-radius: 14px; padding: 18px 20px 8px; margin: 20px 0; }
+  .essentiel h2 { margin: 0 0 8px; font-style: italic; }
+  details { border: 1px solid #c9d2e6; border-radius: 10px; margin: 0 0 10px; }
+  summary { cursor: pointer; padding: 13px 16px; font-weight: 700; }
+  details p { padding: 0 16px 4px; }
+  .sommaire ol { padding: 0 16px 8px 40px; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 18px; font-size: .96rem; }
+  th { text-align: left; background: var(--bleu); color: #fff; padding: 9px 12px; }
+  td { padding: 9px 12px; border-bottom: 1px solid #d6ddee; vertical-align: top; }
+  tbody tr:nth-child(even) td { background: #F7F9FE; }
+  .btn-cta, main a.btn-cta { display: inline-block; font-weight: 700; padding: 13px 22px; border-radius: 8px; background: var(--bleu); color: #fff; text-decoration: none; }
+  .btn-cta:hover { filter: brightness(1.15); }
+  footer { background: var(--fond); padding: 22px 0 28px; font-size: .9rem; color: var(--gris); text-align: center; }
+  footer a { color: var(--gris); display: inline-block; padding: 6px 9px; }
+  footer a[aria-current] { font-weight: 700; color: var(--bleu); text-decoration: none; }
+  @media (max-width: 640px) {
+    .hero { padding: 24px 0; }
+    table, tbody, tr, td { display: block; }
+    thead { position: absolute; left: -9999px; }
+    tr { border: 1px solid #d6ddee; border-radius: 10px; margin-bottom: 10px; padding: 10px 14px; }
+    td, tbody tr:nth-child(even) td { border: 0; padding: 0; background: none; }
+    td + td { margin-top: 5px; }
+    td:first-child { font-weight: 600; }
+    td + td::before { content: attr(data-t) " : "; color: var(--gris); font-size: .88rem; }html:not([lang=fr]) td + td::before{content:attr(data-t) ": "}
+  }
+  footer .langues { margin-top: 10px; }
+</style>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="5b6fd7db-b6cc-44d5-920d-7ca8845f9110" data-domains="cirkyt.fr"></script>
+</head>
+<body>
+<header><div class="wrap"><a href="../index.html"><img src="../logo.png" alt="CIRKYT, zurück zur Startseite"></a></div></header>
+<section class="hero">
+  <svg class="swoosh" viewBox="0 0 1000 420" aria-hidden="true"><defs><linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#0A3291" stop-opacity="0"/><stop offset=".6" stop-color="#3D63C9" stop-opacity=".30"/><stop offset="1" stop-color="#0A3291" stop-opacity=".12"/></linearGradient></defs>
+    <path d="M60 330 C 300 120, 700 40, 930 110 C 990 130, 960 190, 860 230 C 900 170, 820 120, 640 130 C 420 145, 230 230, 60 330 Z" fill="url(#sw)"/></svg>
+  <div class="wrap"><h1>Datenschutzerklärung</h1><p>Gültig ab 1. Januar 2027</p></div>
+</section>
+<main><div class="wrap">
+<p>Dies ist eine Übersetzung der <a href="../confidentialite.html">französischen Fassung</a>. Weichen die beiden voneinander ab, ist die französische Fassung maßgeblich. Alle Rechte, die dir das Gesetz deines Landes gibt, behältst du.</p>
+<p>CIRKYT ist eine App für Motorradfahrer auf der Rennstrecke. Du nutzt sie auf dem Handy und im Browser unter appli.cirkyt.fr. Diese Seite gilt für beides. Sie erklärt, welche Daten die App nutzt, warum, wer sie sieht und wie du sie löschst.</p>
+<section class="essentiel"><h2>Das Wichtigste</h2><ul>
+<li>Keine Werbung, und deine Daten werden nie verkauft.</li>
+<li>Du bestimmst, wer jede deiner Aktivitäten sieht.</li>
+<li>Dein Benutzername und dein Profilfoto sind für andere Fahrer sichtbar, auch wenn dein Profil privat ist.</li>
+<li>Die App verfolgt nicht, wo du dich bewegst. Eine Laptimer-Datei, die du importierst, enthält genaue Positionen, Uhrzeiten und Geschwindigkeiten: Sie wird privat gespeichert.</li>
+<li>Du kannst dein Konto in der App oder im Web löschen.</li>
+<li>Eine Frage? Schreib an <a href="mailto:contact@cirkyt.fr">contact@cirkyt.fr</a>.</li>
+</ul></section>
+<details class="sommaire"><summary>Inhalt</summary><ol><li><a href="#p1">Wer für deine Daten verantwortlich ist</a></li><li><a href="#p2">Welche Daten CIRKYT nutzt</a></li><li><a href="#p3">Wer unter den Fahrern was sieht</a></li><li><a href="#p4">Die Berechtigungen auf deinem Handy</a></li><li><a href="#p5">Deine Zeiten von einem Foto lesen</a></li><li><a href="#p6">Meldungen und Moderation</a></li><li><a href="#p7">Deine Dokumente und Buchungen</a></li><li><a href="#p8">Die Dienstleister von CIRKYT</a></li><li><a href="#p9">Wie lange deine Daten gespeichert werden</a></li><li><a href="#p10">Dein Konto löschen</a></li><li><a href="#p11">Deine Rechte</a></li><li><a href="#p12">Sicherheit</a></li><li><a href="#p13">Mindestalter</a></li><li><a href="#p14">Änderungen</a></li></ol></details>
+<h2 id="p1">1. Wer für deine Daten verantwortlich ist</h2>
+<p>Verantwortlich ist der Herausgeber von CIRKYT: Grégory Cribelle, <a href="mailto:contact@cirkyt.fr">contact@cirkyt.fr</a>. Seine Adresse und seine Telefonnummer stehen im <a href="../mentions-legales.html">Impressum</a> (auf Französisch).</p>
+<p>Eine Gesellschaft CIRKYT wird gerade gegründet. Wenn sie übernimmt, wird diese Seite aktualisiert und du wirst informiert.</p>
+<h2 id="p2">2. Welche Daten CIRKYT nutzt</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Daten</th>
+<th>Warum</th>
+<th>Rechtsgrundlage</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-t="
+
+Daten"><strong>Konto</strong>: E-Mail, Benutzername, Passwort, wenn du eines anlegst</td>
+<td data-t="Warum">Dein Konto erstellen und dich anmelden</td>
+<td data-t="Rechtsgrundlage">Vertrag</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten"><strong>Anmeldung mit Google oder Apple</strong>, wenn du sie wählst: E-Mail, Kennung deines Kontos dort, genutzter Dienst</td>
+<td data-t="Warum">Dein Konto erstellen und dich anmelden</td>
+<td data-t="Rechtsgrundlage">Vertrag</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten"><strong>Deine Zustimmung zu den Bedingungen</strong>: Datum und akzeptierte Fassung</td>
+<td data-t="Warum">Diese Zustimmung nachweisen können</td>
+<td data-t="Rechtsgrundlage">Berechtigtes Interesse</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten"><strong>Sprache der App</strong></td>
+<td data-t="Warum">Dir die E-Mails von CIRKYT in deiner Sprache senden</td>
+<td data-t="Rechtsgrundlage">Vertrag</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten"><strong>Geburtsdatum</strong></td>
+<td data-t="Warum">Prüfen, dass du volljährig bist</td>
+<td data-t="Rechtsgrundlage">Vertrag</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten"><strong>Altersgruppe</strong>, aus deinem Geburtsdatum berechnet</td>
+<td data-t="Warum">Filter „Alter“ in der Rangliste</td>
+<td data-t="Rechtsgrundlage">Berechtigtes Interesse</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten"><strong>Nationalität</strong></td>
+<td data-t="Warum">Deine Flagge zeigen, wenn du das möchtest</td>
+<td data-t="Rechtsgrundlage">Vertrag</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten"><strong>Optionales Profil</strong>: Foto, Vorstellung</td>
+<td data-t="Warum">Dein Profil ergänzen</td>
+<td data-t="Rechtsgrundlage">Vertrag</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten"><strong>Geschlecht</strong>: Mann, Frau oder nicht angegeben</td>
+<td data-t="Warum">Filter Mann oder Frau in der Rangliste, anfängliche Figur deiner Ausrüstung</td>
+<td data-t="Rechtsgrundlage">Einwilligung</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten"><strong>Garage</strong>: Motorräder, Teile, Setup, Wartung, Rechnungen, Fotos</td>
+<td data-t="Warum">Dein Motorrad und sein Setup im Blick behalten</td>
+<td data-t="Rechtsgrundlage">Vertrag</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten"><strong>Ausrüstung</strong>: Kauf-, Herstellungs- und Prüfdatum, Preis, Seriennummer, Fotos, Dokumente</td>
+<td data-t="Warum">Alter und Zustand deiner Ausrüstung im Blick behalten</td>
+<td data-t="Rechtsgrundlage">Vertrag</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten"><strong>Stürze</strong>: Datum, Strecke, Motorrad, betroffene Ausrüstung, Fotos</td>
+<td data-t="Warum">Wissen, welche Ausrüstung geprüft oder ersetzt werden muss</td>
+<td data-t="Rechtsgrundlage">Vertrag</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten"><strong>Meine Dokumente</strong>: Lizenz, Versicherung, Führerschein, Haftungsverzicht, Ablaufdaten</td>
+<td data-t="Warum">Sie griffbereit haben und dich vor dem Ablauf erinnern</td>
+<td data-t="Rechtsgrundlage">Vertrag</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten"><strong>Vorbereitung</strong>: Anfahrt, Checklisten, Budget und Ausgaben der Saison</td>
+<td data-t="Warum">Deine Tage und deine Saison vorbereiten</td>
+<td data-t="Rechtsgrundlage">Vertrag</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten"><strong>Aktivitäten</strong>: Daten, Strecken, Veranstalter, Runden, Zeiten, Geschwindigkeit, GPS-Spur des Laptimers, importierte Datei, Notizen, Fahrgefühl, Fotos</td>
+<td data-t="Warum">Dein Logbuch führen, deinen Verlauf speichern und, wenn du deine Zeiten teilst, dein Niveau in den Ranglisten einordnen</td>
+<td data-t="Rechtsgrundlage">Vertrag</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten"><strong>Dateien eines nicht erkannten Laptimers</strong>, wenn du sie senden möchtest: Zeiten, Fahrlinie, Marke und Modell des Laptimers</td>
+<td data-t="Warum">CIRKYT beibringen, diesen Laptimer zu lesen, und dir antworten</td>
+<td data-t="Rechtsgrundlage">Einwilligung</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten"><strong>Meine Streckennotizen</strong>: Gänge, Notizen, Fotos und Zeichnungen, Kurve für Kurve</td>
+<td data-t="Warum">Deine Notizen beim nächsten Trackday wiederfinden, auch ohne Netz</td>
+<td data-t="Rechtsgrundlage">Vertrag</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten"><strong>Prüfung einer deiner Zeiten</strong>, wenn du sie verlangst: Grund, von deinem Laptimer angezeigte Zeit, Nachrichten, Screenshot, Datei des Turns</td>
+<td data-t="Warum">Diese Zeit prüfen, sie korrigieren, wenn der Fehler bei CIRKYT liegt, und dir antworten</td>
+<td data-t="Rechtsgrundlage">Einwilligung</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten"><strong>Austausch</strong>: Beiträge, Storys, Kommentare, Boosts, Follower, Nachrichten, Gruppen</td>
+<td data-t="Warum">Die Community-Funktionen betreiben</td>
+<td data-t="Rechtsgrundlage">Vertrag</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten"><strong>Trackdays</strong>: Favoriten, Hinweise, Teilnahmen</td>
+<td data-t="Warum">Die Termine verfolgen, die dich interessieren</td>
+<td data-t="Rechtsgrundlage">Vertrag</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten"><strong>Benachrichtigungen</strong>: Kennung, Typ und Sprache deines Handys</td>
+<td data-t="Warum">Dir die Benachrichtigungen senden, denen du zustimmst</td>
+<td data-t="Rechtsgrundlage">Einwilligung, und berechtigtes Interesse bei einer gemeldeten Zeit oder einer Antwort von CIRKYT</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten"><strong>Technische Daten</strong>: IP-Adresse, Verbindungsprotokolle</td>
+<td data-t="Warum">Konten schützen und Missbrauch blockieren</td>
+<td data-t="Rechtsgrundlage">Berechtigtes Interesse</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten"><strong>Nutzung der App</strong>: Datum der letzten Öffnung, gelesene oder abgelehnte Laptimer-Dateien</td>
+<td data-t="Warum">Dir bei Problemen helfen und zählen, wie viele Fahrer CIRKYT nutzen</td>
+<td data-t="Rechtsgrundlage">Berechtigtes Interesse</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten"><strong>Herkunft der Importe</strong>: Website oder App</td>
+<td data-t="Warum">Wissen, woher die Zeitdateien kommen, um den Import zu verbessern</td>
+<td data-t="Rechtsgrundlage">Berechtigtes Interesse</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten"><strong>Besuche auf der Website eines Veranstalters</strong>: eine Summe pro Tag, ohne deinen Namen</td>
+<td data-t="Warum">Wissen, wie viele Fahrer CIRKYT an die Veranstalter vermittelt</td>
+<td data-t="Rechtsgrundlage">Berechtigtes Interesse</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten"><strong>Aufrufe deiner Aktivitäten</strong>: eine Summe pro Tag, ohne die Namen derer, die sie öffnen</td>
+<td data-t="Warum">Das Interesse der Fahrer an Trackdays messen</td>
+<td data-t="Rechtsgrundlage">Berechtigtes Interesse</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten"><strong>Prüfung der Fotos</strong>, die du anderen Fahrern zeigst</td>
+<td data-t="Warum">Nacktheit, schockierende Gewalt und Hasssymbole ablehnen, bevor andere das Foto sehen</td>
+<td data-t="Rechtsgrundlage">Berechtigtes Interesse</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten"><strong>Anzahl der Sendungen</strong>: Beiträge, Fotos, Abos</td>
+<td data-t="Warum">Spam vermeiden</td>
+<td data-t="Rechtsgrundlage">Berechtigtes Interesse</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten"><strong>Meldungen</strong>, deine Antworten und Moderationsentscheidungen</td>
+<td data-t="Warum">Fahrer schützen und Missbrauch bearbeiten</td>
+<td data-t="Rechtsgrundlage">Rechtliche Verpflichtung und berechtigtes Interesse</td>
+</tr>
+</tbody>
+</table>
+<p>E-Mail, Benutzername und Geburtsdatum sind Pflicht, ebenso ein Passwort, wenn du dich per E-Mail registrierst. Die Nationalität ist optional. Beim Geschlecht kannst du „Nicht angegeben“ antworten und deine Antwort jederzeit ändern. Alles, was du danach hinzufügst, ist optional. Technische Daten, die Nutzung der App, die Herkunft der Importe, Aufrufe und Besuche werden automatisch erfasst.</p>
+<p>CIRKYT kann dein Passwort nicht lesen. Deine Suchen nach Strecken und Fahrern dienen dazu, dir zu antworten, und werden dann vergessen.</p>
+<p><strong>Anmeldung mit Google oder Apple.</strong> Wenn deine App sie anbietet und du sie wählst, übermittelt dieser Dienst CIRKYT deine E-Mail-Adresse und eine Kennung. Bei Apple kannst du deine Adresse verbergen. Google und Apple können auch deinen Namen senden, Google auch dein Foto: CIRKYT entfernt sie, ohne sie deinem Konto hinzuzufügen. Nur dein Name kann eine Zeit lang in technischen Protokollen bleiben. CIRKYT erhält nie dein Google- oder Apple-Passwort.</p>
+<p>Wenn du die Website eines Veranstalters öffnest, erhöht CIRKYT eine Summe um eins. Damit du nicht doppelt gezählt wirst, behält der Server deinen Besuch für diesen Tag im Arbeitsspeicher, ohne ihn zu speichern. Der Veranstalter kann diese Summe erfahren, aber nie, wer seine Website geöffnet hat. Die Aufrufe deiner Aktivitäten werden genauso gezählt.</p>
+<p>CIRKYT zählt außerdem für jeden Veranstalter, wie viele Fahrer angeben, bei seinen Tagen angemeldet zu sein, oder dort gefahren sind. Grundlage ist, was du in deinen Aktivitäten und deinen Trackdays eingetragen hast. Der Veranstalter erhält nur Summen, ohne Namen und nie unter 5. Alle Fahrer zählen in diesen Summen mit, auch bei einer Aktivität „Nur ich“ oder einer verborgenen Teilnahme. Niemand sieht dadurch deine Aktivität oder deinen Namen.</p>
+<p><strong>Du kannst ablehnen, dass deine Altersgruppe für den Filter „Alter“ genutzt wird.</strong> Schreib dafür an <a href="mailto:contact@cirkyt.fr">contact@cirkyt.fr</a>. Deine Zeiten bleiben in der Rangliste. Sie fehlen nur, wenn ein Fahrer nach Alter filtert.</p>
+<p><strong>Du kannst diese Statistiken ablehnen</strong>, indem du an <a href="mailto:contact@cirkyt.fr">contact@cirkyt.fr</a> schreibst. Bereits gezählte Besuche auf der Website eines Veranstalters können nicht entfernt werden, weil CIRKYT nicht weiß, von wem sie stammen.</p>
+<p>Die GPS-Spur stammt aus der Laptimer-Datei, die du importierst. Sie zeigt deine Fahrlinie auf der Strecke. CIRKYT gewinnt daraus deine Runden und die Punkte, die nötig sind, um Strecke und Fahrtrichtung zu erkennen. Deine Originaldatei wird vollständig in deinem Konto gespeichert, mit allem, was dein Laptimer hineingeschrieben hat: vollständige Spur, Schräglage des Motorrads, Messwerte der Sensoren, manchmal ein Name oder eine Gerätenummer. Wenn CIRKYT deine Datei nicht lesen kann, öffnet sie niemand ohne deine Zustimmung.</p>
+<p><strong>Eine nicht erkannte Datei senden.</strong> Wenn du sie senden möchtest, dient sie nur dazu, das Lesen deines Laptimers zu lernen, und CIRKYT kann dir in der App und per E-Mail antworten. Die für diese Arbeit angelegte Kopie wird spätestens ein Jahr nach dem Senden gelöscht. Du kannst die Löschung früher verlangen, unter <a href="mailto:contact@cirkyt.fr">contact@cirkyt.fr</a>.</p>
+<p><strong>Eine deiner Zeiten prüfen lassen.</strong> Wenn dir eine Zeit aus einer Laptimer-Datei falsch scheint, kannst du CIRKYT bitten, sie zu prüfen. Mit dem Senden deiner Anfrage erlaubst du CIRKYT, die Datei dieses Turns zu öffnen, nur um deine Zeiten zu prüfen. Diese Einwilligung endet, wenn deine Anfrage abgeschlossen ist, und jedes Öffnen der Datei wird protokolliert. Du kannst sie vorher widerrufen, unter <a href="mailto:contact@cirkyt.fr">contact@cirkyt.fr</a>. Bis dahin bleibt deine Zeit in der Rangliste.</p>
+<p>Der Screenshot ist optional. CIRKYT entfernt daraus den Standort und dein Handymodell. Liegt der Fehler bei CIRKYT, wird deine Datei neu gelesen, und die Zeiten deines Tages werden ersetzt. Niemand ändert sie von Hand. Du kannst deine Anfrage in den Einstellungen unter „Meine Meldungen“ verfolgen.</p>
+<p>Schreib keine Gesundheitsinformationen in deine Notizen, Stürze, Nachrichten oder Beiträge und füge keine medizinischen Dokumente hinzu. CIRKYT braucht sie nicht.</p>
+<h2 id="p3">3. Wer unter den Fahrern was sieht</h2>
+<p>Vor deiner ersten Aktivität fragt dich die App, wer sie sehen darf. Ohne deine Antwort wird nichts geteilt.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Element</th>
+<th>Wer es sieht</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-t="
+
+Element">Benutzername und Profilfoto</td>
+<td data-t="Wer es sieht">Alle Fahrer</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Element">Vorstellung, Nationalität, Motorrad</td>
+<td data-t="Wer es sieht">Je nach deinen Privatsphäre-Einstellungen</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Element">Alter und Altersgruppe</td>
+<td data-t="Wer es sieht">Werden anderen Fahrern nie angezeigt. Ist dein Profil öffentlich, dient deine Altersgruppe dem Filter „Alter“ in der Rangliste</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Element">Geschlecht</td>
+<td data-t="Wer es sieht">Wird nie in deinem Profil angezeigt. Ist dein Profil öffentlich, dient deine Antwort dem Filter Mann oder Frau in der Rangliste</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Element">Genaues Geburtsdatum und E-Mail</td>
+<td data-t="Wer es sieht">Nie die anderen Fahrer</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Element">Ausrüstung, Stürze, Dokumente, Vorbereitung, Budget und Streckennotizen</td>
+<td data-t="Wer es sieht">Nur du</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Element">Aktivität „Alle“</td>
+<td data-t="Wer es sieht">Alle Fahrer, mit deinen Zeiten in den Ranglisten</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Element">Aktivität „Meine Follower“</td>
+<td data-t="Wer es sieht">Nur deine Follower, auch in der Rangliste</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Element">Aktivität „Nur ich“</td>
+<td data-t="Wer es sieht">Nur du</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Element">Veranstalter deines Tages, wenn du ihn angibst</td>
+<td data-t="Wer es sieht">Alle, die die Aktivität sehen</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Element">Herkunft deiner Zeit: Laptimer, Foto oder von Hand eingegeben</td>
+<td data-t="Wer es sieht">Alle, die deine Zeit in einer Rangliste sehen</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Element">„Du bist gefahren mit“</td>
+<td data-t="Wer es sieht">Nur du. Die Liste zeigt Fahrer, denen du folgst und die dir folgen und die am selben Tag auf derselben Strecke waren</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Element">Setup des Motorrads</td>
+<td data-t="Wer es sieht">Verborgen, solange du es nicht teilst</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Element">Fotos einer geteilten Aktivität</td>
+<td data-t="Wer es sieht">Alle, die die Aktivität sehen, außer du entfernst sie</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Element">Teilnahme an einem Trackday</td>
+<td data-t="Wer es sieht">Alle Fahrer bei öffentlichem Profil, deine Follower bei privatem Profil. Du kannst das abschalten</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Element">Private Nachrichten und Gruppen</td>
+<td data-t="Wer es sieht">Die Mitglieder der Unterhaltung. In einer Gruppe entscheidet, wer ein Mitglied hinzufügt, ob es die früheren Nachrichten lesen darf. In der App legst du fest, wer dir schreiben kann</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Privates Profil und öffentliche Zeiten sind zwei verschiedene Einstellungen.</strong> Auch mit einem privaten Profil bleibt eine Aktivität mit der Einstellung „Alle“ in der Rangliste und für alle sichtbar.</p>
+<p><strong>„Du bist gefahren mit“.</strong> Die Fahrer in deiner Liste können auch dich in ihrer sehen, wenn du sie deine Aktivität sehen lässt. Um dort nicht zu erscheinen, stell die Aktivität auf „Nur ich“ oder verbirg deine Aktivitäten in deinem Profil.</p>
+<p>Wenn du einen Beitrag über einen Link teilst, kann ihn jeder öffnen, der diesen Link hat, auch ohne Konto.</p>
+<p><strong>Eine Aktivität außerhalb von CIRKYT teilen.</strong> Wenn du bei einer Aktivität „Alle“ auf „Teilen“ tippst und dein Profil öffentlich ist, erstellt CIRKYT eine Webseite und fügt ihren Link deinem Bild oder Video hinzu. Die Seite besteht ab diesem Moment, auch wenn du das Teilen-Fenster danach schließt. Jeder, der den Link hat, kann sie lesen, auch ohne Konto: deinen Benutzernamen, die Strecke und ihr Land, das Datum, dein Motorrad, deine beste Zeit, ob es deine Bestzeit ist, den Streckenverlauf, die Anzahl der Turns und Runden. Was du auf dem Bild ausblendest, steht dort nicht. Die Seite zeigt nie deine Fotos, deine Notizen, dein Setup oder die Einzelheiten deiner Runden. CIRKYT bittet Suchmaschinen, sie nicht anzuzeigen.</p>
+<p>Damit keine Seite erstellt wird, stell die Aktivität vor dem Teilen auf „Meine Follower“ oder „Nur ich“. Dieselbe Einstellung schließt eine bereits erstellte Seite. Sie schließt sich auch, wenn du dein Profil auf privat stellst oder die Aktivität oder dein Konto löschst.</p>
+<p>Die Unterlagen zu Diebstahl und Sturz sind PDFs, die auf deinem Handy erstellt werden. CIRKYT sendet sie an niemanden: Du entscheidest, wem du sie gibst.</p>
+<p>Der Herausgeber kann auf Daten zugreifen, wenn das nötig ist, um ein Problem zu beheben, deine Anfrage zu beantworten oder eine Meldung zu bearbeiten. Deine Nachrichten sind nicht Ende-zu-Ende-verschlüsselt.</p>
+<h2 id="p4">4. Die Berechtigungen auf deinem Handy</h2>
+<p>Jede Berechtigung ist optional. Du kannst sie in den Handy-Einstellungen entziehen.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Berechtigung</th>
+<th>Verwendung</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-t="
+
+Berechtigung">Kamera und Fotos</td>
+<td data-t="Verwendung">Bilder hinzufügen, die du auswählst, und Bilder speichern, die du erstellst</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Berechtigung">Ungefährer Standort</td>
+<td data-t="Verwendung">Trackdays „In meiner Nähe“ finden. Er bleibt auf deinem Handy</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Berechtigung">Kontakte</td>
+<td data-t="Verwendung">Freunde finden, die schon registriert sind</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Berechtigung">Benachrichtigungen</td>
+<td data-t="Verwendung">Dich über eine Nachricht, eine Reaktion, einen neuen Termin, eine zu prüfende Zeit oder eine Antwort von CIRKYT informieren</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Bei den Kontakten</strong> liest die App nur die E-Mail-Adressen. Sie wandelt sie auf deinem Handy in Zeichenfolgen um, sogenannte Hashwerte, und sendet diese an den Server von CIRKYT, der sie mit den Fahrern vergleicht, die gefunden werden möchten. CIRKYT speichert weder dein Adressbuch noch diese Hashwerte noch das Ergebnis. Die Einstellung „Von meinen Kontakten gefunden werden“ ist anfangs ausgeschaltet.</p>
+<p><strong>Bei den Benachrichtigungen</strong> werden die zu einer gemeldeten Zeit oder zu einer Antwort von CIRKYT (Meldung, Laptimer, geprüfte Zeit) auch dann gesendet, wenn du die anderen in CIRKYT ausschaltest. Um gar keine zu erhalten, schalte sie in den Handy-Einstellungen aus: E-Mail und App informieren dich trotzdem.</p>
+<p>CIRKYT nutzt dein Mikrofon nicht.</p>
+<h2 id="p5">5. Deine Zeiten von einem Foto lesen</h2>
+<p>Dieser Teil gilt, sobald deine App „Meine Zeiten fotografieren“ anbietet. Du fotografierst ein Blatt oder einen Bildschirm mit Zeiten, um nicht alles abtippen zu müssen. Das Foto liest eine künstliche Intelligenz, der Dienst Claude des Unternehmens Anthropic.</p>
+<ul>
+<li>Die App bittet dich vor dem ersten Senden um deine Zustimmung. Du kannst sie in deinen Einstellungen widerrufen. Ohne sie gibst du deine Zeiten von Hand ein.</li>
+<li>Das Foto wird ohne deinen Benutzernamen, ohne seinen Standort und ohne dein Handymodell gesendet.</li>
+<li>CIRKYT speichert das Foto nicht.</li>
+<li>Anthropic trainiert seine Modelle nicht damit. Es löscht das Foto in der Regel innerhalb von 30 Tagen und kann es bis zu 2 Jahre aufbewahren, wenn seine Sicherheitsprüfungen es melden. Die Bewertung aus diesen Prüfungen kann bis zu 7 Jahre aufbewahrt werden.</li>
+<li>Vor dem Senden schneidest du das Foto auf deinem Handy zu. Was außerhalb des Ausschnitts liegt, wird nicht gesendet.</li>
+<li>Stehen andere Namen im Ausschnitt, werden sie mit dem Foto übermittelt. CIRKYT behält nur deine Zeiten.</li>
+<li>Du prüfst die gelesenen Zeiten immer, bevor du sie speicherst.</li>
+</ul>
+<h2 id="p6">6. Meldungen und Moderation</h2>
+<p>Wenn du eine Nachricht meldest, wird eine Kopie dieser Nachricht und der beiden vorherigen der Person gezeigt, die die Meldung bearbeitet. Der Bildschirm erinnert dich vor dem Senden daran. Diese Kopie wird gelöscht, sobald die Meldung abgeschlossen ist. In der App findest du deine Meldungen und die Antwort von CIRKYT.</p>
+<p>Ein automatischer Filter lehnt bestimmte rassistische, antisemitische, homophobe oder nationalsozialistische Wörter in öffentlichen Texten ab. Er liest nie deine privaten Nachrichten und bestraft niemanden. Wird ein Text zu Unrecht abgelehnt, schreib an <a href="mailto:contact@cirkyt.fr">contact@cirkyt.fr</a>: Ein Mensch sieht ihn sich an.</p>
+<p><strong>Prüfung der Fotos.</strong> Bevor andere Fahrer dein Foto sehen, sieht eine künstliche Intelligenz es sich an, um Nacktheit, schockierende Gewalt und Hasssymbole abzulehnen. Es ist der Dienst Claude des Unternehmens Anthropic, derselbe wie in Teil 5. Das gilt für dein Profilfoto und für die Fotos in deinen Beiträgen, deinen Storys und den Aktivitäten, die du teilst.</p>
+<ul>
+<li>Deine privaten Nachrichten, Gruppen, Dokumente, deine Garage, deine Ausrüstung und deine Streckennotizen werden nie geprüft. Die Fotos einer Aktivität „Nur ich“ auch nicht, außer du teilst sie später.</li>
+<li>Eine verkleinerte Kopie des Fotos wird ohne deinen Benutzernamen, ohne den Aufnahmeort und ohne dein Handymodell gesendet. Anthropic bewahrt sie so lange auf wie die Fotos in Teil 5 und trainiert seine Modelle nicht damit.</li>
+<li>Zeigt das Foto eindeutig eines dieser drei Dinge, wird es sofort abgelehnt. Die App sagt dir, warum, und CIRKYT bewahrt das Foto nicht auf.</li>
+<li>Im Zweifel sieht ein Mensch bei CIRKYT es sich an und entscheidet. Bis dahin bist du der einzige Fahrer, der es sieht.</li>
+<li>Ist es ein Fehler, tippe auf „Prüfung beantragen“: Ein Mensch bei CIRKYT sieht sich das Foto an und entscheidet.</li>
+<li>Lehnt dieser Mensch es ab, wird das Foto gelöscht, und du erhältst eine E-Mail.</li>
+</ul>
+<p>Diese Prüfung betrachtet das Bild. Sie versucht nicht, Personen zu erkennen oder etwas über deine Gesundheit, deine Religion, deine Meinungen oder deine Sexualität zu erfahren. Sie bestraft nie dein Konto.</p>
+<p>Moderationsentscheidungen trifft ein Mensch, außer in drei Fällen:</p>
+<ul>
+<li>Ein Foto, das eindeutig Nacktheit, schockierende Gewalt oder ein Hasssymbol zeigt, wird automatisch abgelehnt.</li>
+<li>Melden mehrere Fahrer einen Beitrag, einen Kommentar oder eine Story, kann dieser Inhalt automatisch ausgeblendet werden, bis ein Mensch entscheidet.</li>
+<li>Eine Zeit in der Rangliste, um deren Prüfung CIRKYT dich gebeten hat, wird nach 7 Tagen ohne Korrektur oder Antwort automatisch entfernt. In deinem Logbuch bleibt sie.</li>
+</ul>
+<p>Du kannst in jedem Fall Einspruch einlegen, und ein Mensch bei CIRKYT entscheidet.</p>
+<h2 id="p7">7. Deine Dokumente und Buchungen</h2>
+<p>Unter „Meine Dokumente“ kannst du deine Lizenz, deine Versicherung, deinen Führerschein oder einen Haftungsverzicht als Foto oder PDF ablegen. Das ist optional. Andere Fahrer und Veranstalter haben keinen Zugriff darauf.</p>
+<p>Die Buchung eines Trackdays in CIRKYT ist noch nicht möglich. Diese Seite wird vorher ergänzt. Bis dahin öffnet „Buchen“ die Website des Veranstalters, für die eigene Regeln gelten.</p>
+<h2 id="p8">8. Die Dienstleister von CIRKYT</h2>
+<p>Sie handeln für CIRKYT und dürfen deine Daten nicht für eigene Werbung nutzen.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Dienstleister</th>
+<th>Aufgabe</th>
+<th>Wo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-t="
+
+Dienstleister">Supabase</td>
+<td data-t="Aufgabe">Datenbank, Anmeldung, Dateien</td>
+<td data-t="Wo">Server in Frankfurt, Unternehmen in Singapur</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Dienstleister">Render</td>
+<td data-t="Aufgabe">Server der App und Browserversion</td>
+<td data-t="Wo">Server in Frankfurt, US-Unternehmen</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Dienstleister">Brevo</td>
+<td data-t="Aufgabe">E-Mails zur Bestätigung, zum Passwort, zur Moderation und als Antwort zu einer gesendeten Datei oder einer geprüften Zeit</td>
+<td data-t="Wo">Französisches Unternehmen</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Dienstleister">Expo, dann Google (Firebase) oder Apple</td>
+<td data-t="Aufgabe">Versand der Benachrichtigungen, einschließlich Text</td>
+<td data-t="Wo">USA</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Dienstleister">Anthropic</td>
+<td data-t="Aufgabe">Lesen der Fotos von Zeiten, mit deiner Zustimmung, und Prüfung der Fotos, die du anderen Fahrern zeigst</td>
+<td data-t="Wo">Speicherung in den USA, Lesen auch in Europa, Asien oder Australien möglich</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Dienstleister">Infomaniak</td>
+<td data-t="Aufgabe">Nachrichten an <a href="mailto:contact@cirkyt.fr">contact@cirkyt.fr</a>, einschließlich Anhängen</td>
+<td data-t="Wo">Schweizer Unternehmen</td>
+</tr>
+</tbody>
+</table>
+<p>Einige haben ihren Sitz außerhalb Europas oder können von dort auf Daten zugreifen. Diese Übermittlungen sind durch die Standardverträge der Europäischen Kommission oder durch das Abkommen zwischen Europa und den USA geregelt.</p>
+<p>Du kannst den Text der Nachrichten in den Benachrichtigungen ausblenden.</p>
+<p>Das Wetter kommt von Visual Crossing. Dieser Dienst erhält nur den Ort der Strecke und das Datum, nichts über dich.</p>
+<p>Wenn du dich mit Google oder Apple anmeldest, weiß dieser Dienst, dass du CIRKYT nutzt. Er arbeitet nicht für CIRKYT: Es gilt seine eigene Datenschutzerklärung.</p>
+<p>CIRKYT kann Daten auch an eine Behörde übermitteln, wenn das Gesetz dazu verpflichtet.</p>
+<h2 id="p9">9. Wie lange deine Daten gespeichert werden</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Daten</th>
+<th>Dauer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-t="
+
+Daten">Konto, Garage, Ausrüstung, Dokumente, Streckennotizen, Aktivitäten, Nachrichten</td>
+<td data-t="Dauer">Solange dein Konto besteht</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten">Zustimmung zu den Bedingungen, Antworten von CIRKYT zu deinen Dateien</td>
+<td data-t="Dauer">Solange dein Konto besteht</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten">Kopie einer nicht erkannten Datei, die du gesendet hast</td>
+<td data-t="Dauer">Höchstens 1 Jahr nach dem Senden</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten">Anfrage zur Prüfung einer Zeit</td>
+<td data-t="Dauer">1 Jahr nach der Antwort von CIRKYT, oder kürzer, wenn du die Aktivität löschst</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten">Screenshot zu dieser Anfrage</td>
+<td data-t="Dauer">Wird gelöscht, sobald CIRKYT die Prüfung abgeschlossen hat</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten">Inaktives Konto</td>
+<td data-t="Dauer">2 Jahre, dann Löschung nach einer Warn-E-Mail</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten">Nie bestätigte Registrierung oder nie akzeptierte Bedingungen</td>
+<td data-t="Dauer">Etwa 8 Tage</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten">Story</td>
+<td data-t="Dauer">24 Stunden, außer eine Meldung ist in Bearbeitung</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten">Gelöschter Beitrag</td>
+<td data-t="Dauer">Sofort nicht mehr sichtbar. Der Text wird innerhalb einer Stunde gelöscht</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten">Beitrag zu einer Aktivität, aus dem Feed gelöscht</td>
+<td data-t="Dauer">Sofort nicht mehr sichtbar. Der Text wird nach 30 Tagen gelöscht, damit du ihn wieder veröffentlichen kannst</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten">Aktivität im Papierkorb</td>
+<td data-t="Dauer">Bis du sie endgültig löschst</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten">Gelöschter Turn</td>
+<td data-t="Dauer">Sofort nicht mehr sichtbar. Wird nach etwa 30 Tagen aus CIRKYT gelöscht, zusammen mit der Datei, die du in die App importiert hattest. Auf deinem Laptimer wird nichts gelöscht, und deine anderen Turns ändern sich nicht</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten">Gelöschte Runde</td>
+<td data-t="Dauer">Sofort nicht mehr sichtbar. Wird nach etwa 30 Tagen gelöscht. Sie bleibt in der in die App importierten Datei, solange du den Turn behältst</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten">Kopie einer gemeldeten Nachricht</td>
+<td data-t="Dauer">Bis zum Ende der Meldung</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten">Abgelehntes Foto</td>
+<td data-t="Dauer">Automatisch abgelehnt: nicht aufbewahrt. Von einem Menschen abgelehnt: nach der Entscheidung gelöscht</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten">Ergebnis der Prüfung eines Fotos durch einen Menschen</td>
+<td data-t="Dauer">1 Jahr</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten">Anzahl der Fotoprüfungen pro Tag</td>
+<td data-t="Dauer">Etwa 7 Tage</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten">Anzahl der Sendungen</td>
+<td data-t="Dauer">Etwa 2 Tage</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten">Moderationsentscheidungen</td>
+<td data-t="Dauer">1 Jahr</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten">Technische Protokolle</td>
+<td data-t="Dauer">Höchstens 1 Jahr</td>
+</tr>
+<tr class="odd">
+<td data-t="
+
+Daten">Sicherungskopien</td>
+<td data-t="Dauer">30 Tage</td>
+</tr>
+<tr class="even">
+<td data-t="
+
+Daten">Nachrichten an <a href="mailto:contact@cirkyt.fr">contact@cirkyt.fr</a>, einschließlich Anhängen</td>
+<td data-t="Dauer">1 Jahr nach der Antwort</td>
+</tr>
+</tbody>
+</table>
+<p>Ist ein gelöschter Beitrag Gegenstand einer Meldung oder eines Einspruchs, wird sein Text bis zu deren Abschluss aufbewahrt.</p>
+<p><strong>Auf deinem Handy.</strong> Damit die App ohne Netz funktioniert, speichert sie eine Kopie von dem, was du öffnest, und lädt im Voraus, was dir an der Strecke nützen kann: Garage, Ausrüstung und deren Dokumente, Streckennotizen, Aktivitäten, Ranglisten, Kalender, Budget und neueste Nachrichten, einschließlich Fotos. Diese Kopie wird gelöscht, wenn du dich abmeldest oder dein Konto löschst. Ansonsten wird alles, was älter als 60 Tage ist, gelöscht, wenn du CIRKYT wieder öffnest.</p>
+<p>Deine Entwürfe, deine Checkliste, dein Budget und deine noch nicht gesendeten Änderungen bleiben auf dem Handy, auch nach einer Abmeldung, damit du nichts verlierst. Die Änderungen werden gesendet, sobald das Netz zurück ist.</p>
+<p><strong>Im Browser.</strong> Damit alles schneller erscheint, speichert CIRKYT auch in deinem Browser eine Kopie: die Seiten, die du öffnest, die erste Seite jedes Tabs und ihre Fotos. Diese Kopie wird gelöscht, wenn du dich abmeldest. Ist deine Anmeldung abgelaufen, wird sie beim nächsten Öffnen der Website gelöscht. Du bleibst angemeldet, bis du dich abmeldest.</p>
+<p>Wenn du dich über deine Einstellungen abmeldest, werden deine Entwürfe und deine noch nicht gesendeten Änderungen gelöscht. CIRKYT warnt dich vorher. Es bleiben nur die Wahl des Designs und einige technische Merker, etwa welche Hinweise schon angezeigt wurden. Läuft deine Anmeldung von selbst ab, werden deine Entwürfe nicht gelöscht: Sie bleiben auf dem Computer. Melde dich an einem gemeinsam genutzten Computer immer über deine Einstellungen ab: Den Tab zu schließen reicht nicht.</p>
+<h2 id="p10">10. Dein Konto löschen</h2>
+<ul>
+<li><strong>In der App</strong>: Profil, Einstellungen, dann ganz unten „Mein Konto löschen“.</li>
+<li><strong>Ohne die App</strong>: Folge der Seite <a href="supprimer-mon-compte.html">Mein Konto löschen</a>.</li>
+</ul>
+<p>In der App wird dein Konto sofort deaktiviert. Per E-Mail wird deine Anfrage innerhalb von 7 Tagen bearbeitet. Nach der Deaktivierung ist dein Konto nicht mehr sichtbar, und du hast 24 Stunden Zeit, uns zu schreiben, falls es ein Irrtum war. Danach ist die Löschung endgültig.</p>
+<p><strong>Was gelöscht wird</strong>: dein Profil, deine Garage, deine Ausrüstung, deine Dokumente, deine Streckennotizen, dein Budget, deine Aktivitäten, deine Dateien, deine Fotos, deine Beiträge und der Text deiner Nachrichten und Kommentare.</p>
+<p><strong>Was bleiben kann</strong>: ein reduziertes Sicherheitsprotokoll für höchstens 1 Jahr und die Sicherungskopien für 30 Tage. Das Gesetz kann verlangen, bestimmte Informationen länger aufzubewahren.</p>
+<p>Wenn du die App von deinem Handy entfernst, wird dein Konto nicht gelöscht.</p>
+<h2 id="p11">11. Deine Rechte</h2>
+<p>Du kannst verlangen, deine Daten einzusehen, zu berichtigen, zu löschen oder ihre Nutzung einzuschränken. Du kannst auch:</p>
+<ul>
+<li>eine Kopie davon erhalten, in einem Format, das du anderswo weiterverwenden kannst;</li>
+<li>aus Gründen, die sich aus deiner Situation ergeben, Nutzungen widersprechen, die auf berechtigtem Interesse beruhen;</li>
+<li>eine Einwilligung jederzeit widerrufen, ohne Auswirkung auf das, was bereits geschehen ist;</li>
+<li>festlegen, was nach deinem Tod mit deinen Daten geschehen soll.</li>
+</ul>
+<p>Schreib an <a href="mailto:contact@cirkyt.fr">contact@cirkyt.fr</a>, möglichst von der Adresse deines Kontos. Du erhältst innerhalb eines Monats eine Antwort.</p>
+<p>Du kannst dich jederzeit bei der französischen Datenschutzbehörde CNIL beschweren, auf <a href="https://www.cnil.fr">cnil.fr</a>.</p>
+<p>Wenn du in einem anderen Land lebst, kannst du dich auch an die Datenschutzbehörde deines Landes wenden.</p>
+<h2 id="p12">12. Sicherheit</h2>
+<p>Der Austausch zwischen App und Server ist verschlüsselt. Deine Dokumente liegen in einem privaten Bereich. Kein System ist unfehlbar: Wenn ein Vorfall ein hohes Risiko für dich bedeutet, wirst du informiert.</p>
+<h2 id="p13">13. Mindestalter</h2>
+<p>CIRKYT ist Personen ab 18 Jahren vorbehalten. Ein von einem Minderjährigen erstelltes Konto wird gelöscht.</p>
+<h2 id="p14">14. Änderungen</h2>
+<p>Wenn sich diese Seite wesentlich ändert, wirst du vor dem Inkrafttreten in der App oder per E-Mail informiert. Das Datum oben zeigt die neueste Fassung.</p>
+<p>Für die Website cirkyt.fr und ihre Warteliste gelten eigene Informationen, im <a href="../mentions-legales.html">Impressum</a> (auf Französisch).</p>
+
+</div></main>
+<footer><div class="wrap">
+  <a href="aide.html">Hilfe und Kontakt</a>
+  <a href="confidentialite.html" aria-current="page">Datenschutz</a>
+  <a href="conditions.html">Nutzungsbedingungen</a>
+  <a href="supprimer-mon-compte.html">Mein Konto löschen</a>
+  <a href="../mentions-legales.html">Impressum (auf Französisch)</a>
+</div><div class="wrap langues">
+  <a href="../confidentialite.html" lang="fr" hreflang="fr">Français</a>
+  <a href="../en/confidentialite.html" lang="en" hreflang="en">English</a>
+  <a href="../es/confidentialite.html" lang="es" hreflang="es">Español</a>
+  <a href="../de/confidentialite.html" lang="de" hreflang="de" aria-current="true">Deutsch</a>
+  <a href="../it/confidentialite.html" lang="it" hreflang="it">Italiano</a>
+</div></footer>
+</body>
+</html>
